@@ -57,7 +57,7 @@ p:last-child{margin-bottom:0}
 
 /* ---------- HERO ---------- */
 .hero{position:relative;min-height:88vh;display:flex;align-items:flex-end;
-  background:var(--black) url('img/hero.jpg') center 60% / cover no-repeat}
+  background:var(--black) url('img/hero.jpg') center 55% / cover no-repeat}
 .hero::after{content:"";position:absolute;inset:0;
   background:linear-gradient(to bottom,rgba(13,14,16,.55) 0%,rgba(13,14,16,.15) 30%,rgba(13,14,16,.45) 60%,rgba(13,14,16,.95) 100%)}
 .hero-inner{position:relative;z-index:2;width:100%;padding:0 0 62px}
@@ -77,13 +77,14 @@ p:last-child{margin-bottom:0}
 /* ---------- GRIDS ---------- */
 .g3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .g2{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
 .fig img{width:100%;height:100%;object-fit:cover;border-radius:2px}
 .fig.tall img{aspect-ratio:3/4}
 .fig.wide img{aspect-ratio:3/2}
 .fig figcaption{font-size:11px;letter-spacing:.13em;text-transform:uppercase;
   color:var(--muted);margin-top:9px}
 .dark .fig figcaption{color:#8a8f97}
-.bleed img{width:100%;aspect-ratio:16/7;object-fit:cover}
+.bleed img{width:100%;aspect-ratio:16/8;object-fit:cover;object-position:center 60%}
 
 /* ---------- LISTS ---------- */
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:30px 44px}
@@ -142,6 +143,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
   .g3 .fig:last-child{grid-column:span 2}
   .g3 .fig:last-child img{aspect-ratio:3/2}
   .g2{grid-template-columns:1fr;gap:14px}
+  .g4{grid-template-columns:repeat(2,1fr);gap:12px}
   .hero{min-height:78vh}
   .bleed img{aspect-ratio:4/3}
 }
@@ -177,7 +179,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
 </header>
 
 <div class="wrap"><div class="stats">
-  <div class="stat"><div class="n">64,156</div><div class="l">Miles</div></div>
+  <div class="stat"><div class="n">64,181</div><div class="l">Miles</div></div>
   <div class="stat"><div class="n">577</div><div class="l">Horsepower</div></div>
   <div class="stat"><div class="n">4.0L</div><div class="l">Biturbo V8</div></div>
   <div class="stat"><div class="n">$149,945</div><div class="l">Original sticker</div></div>
@@ -212,14 +214,17 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
     <div class="kicker">Outside</div>
     <h2>Obsidian Black,<br>stainless and red.</h2>
     <div class="rule"></div>
-    <figure class="fig" style="margin-bottom:20px">
-      <img src="img/side.jpg" alt="2019 AMG G 63 side profile" loading="lazy" style="aspect-ratio:3/2;object-fit:cover">
-      <figcaption>Profile &mdash; stainless running boards, AMG side exhaust</figcaption>
-    </figure>
     <div class="g3">
-      <figure class="fig tall"><img src="img/hero.jpg" alt="Front three-quarter view with brush guard" loading="lazy"><figcaption>Brush guard &amp; LED headlamps</figcaption></figure>
-      <figure class="fig tall"><img src="img/wheel.jpg" alt="20-inch AMG wheel with red brake caliper" loading="lazy"><figcaption>20&Prime; AMG wheels, red calipers</figcaption></figure>
-      <figure class="fig tall"><img src="img/rear.jpg" alt="Rear with stainless spare wheel cover" loading="lazy"><figcaption>Stainless spare cover</figcaption></figure>
+      <figure class="fig tall"><img src="img/front-left.jpg" alt="Front three-quarter view with brush guard" loading="lazy"><figcaption>Brush guard &amp; LED headlamps</figcaption></figure>
+      <figure class="fig tall"><img src="img/front-right.jpg" alt="Front three-quarter view, passenger side" loading="lazy"><figcaption>Stainless running boards</figcaption></figure>
+      <figure class="fig tall"><img src="img/rear.jpg" alt="Rear three-quarter with spare wheel cover" loading="lazy"><figcaption>Stainless spare cover</figcaption></figure>
+    </div>
+    <div style="height:18px"></div>
+    <div class="g4">
+      <figure class="fig tall"><img src="img/tire-1.jpg" alt="Wheel and tire" loading="lazy"><figcaption>Pirelli Scorpion Zero</figcaption></figure>
+      <figure class="fig tall"><img src="img/tire-2.jpg" alt="Wheel and tire" loading="lazy"><figcaption>20&Prime; AMG wheels</figcaption></figure>
+      <figure class="fig tall"><img src="img/tire-3.jpg" alt="Wheel with red brake caliper" loading="lazy"><figcaption>Red AMG calipers</figcaption></figure>
+      <figure class="fig tall"><img src="img/tire-4.jpg" alt="Wheel and tire" loading="lazy"><figcaption>All four corners</figcaption></figure>
     </div>
   </div>
 </section>
@@ -230,14 +235,21 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
     <div class="kicker">Inside</div>
     <h2>designo Saddle Brown Nappa,<br>walnut and leather everywhere you touch.</h2>
     <div class="rule"></div>
-    <figure class="fig" style="margin-bottom:20px">
-      <img src="img/console.jpg" alt="Center console with walnut trim" loading="lazy" style="aspect-ratio:3/2;object-fit:cover">
-      <figcaption>Natural grain walnut, leather dash, 12.3&Prime; widescreen cockpit</figcaption>
-    </figure>
     <div class="g3">
-      <figure class="fig tall"><img src="img/front-seats.jpg" alt="Front seats in saddle brown Nappa" loading="lazy"><figcaption>Front seats</figcaption></figure>
+      <figure class="fig tall"><img src="img/front-seats.jpg" alt="Driver seat and dash in saddle brown Nappa" loading="lazy"><figcaption>Front seats</figcaption></figure>
+      <figure class="fig tall"><img src="img/console.jpg" alt="Center console with walnut trim" loading="lazy"><figcaption>Walnut console</figcaption></figure>
       <figure class="fig tall"><img src="img/rear-seats.jpg" alt="Rear seats in saddle brown Nappa" loading="lazy"><figcaption>Rear seats</figcaption></figure>
-      <figure class="fig tall"><img src="img/cockpit.jpg" alt="AMG Performance steering wheel" loading="lazy"><figcaption>AMG Performance wheel</figcaption></figure>
+    </div>
+    <div style="height:18px"></div>
+    <div class="g3">
+      <figure class="fig tall"><img src="img/cluster.jpg" alt="AMG instrument cluster showing 64,181 miles" loading="lazy"><figcaption>64,181 miles</figcaption></figure>
+      <figure class="fig tall"><img src="img/sunroof.jpg" alt="Sunroof" loading="lazy"><figcaption>Sunroof</figcaption></figure>
+      <figure class="fig tall"><img src="img/cargo.jpg" alt="Cargo area" loading="lazy"><figcaption>Cargo area</figcaption></figure>
+    </div>
+    <div style="height:18px"></div>
+    <div class="g2">
+      <figure class="fig tall"><img src="img/engine-1.jpg" alt="Engine bay, 4.0L AMG biturbo V8" loading="lazy" style="aspect-ratio:4/3"><figcaption>4.0L AMG biturbo V8</figcaption></figure>
+      <figure class="fig tall"><img src="img/engine-2.jpg" alt="Engine bay, passenger side" loading="lazy" style="aspect-ratio:4/3"><figcaption>Clean engine bay</figcaption></figure>
     </div>
   </div>
 </section>
@@ -296,8 +308,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
 </section>
 
 <!-- ================= BLEED ================= -->
-<!-- Replace with a daylight side profile when you have one: save it as img/bleed.jpg and change src below -->
-<section class="bleed"><img src="img/side.jpg" alt="2019 AMG G 63" loading="lazy"></section>
+<section class="bleed"><img src="img/bleed.jpg" alt="2019 AMG G 63" loading="lazy"></section>
 
 <!-- ================= HISTORY ================= -->
 <section class="section cream">
@@ -353,7 +364,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
             <div class="t">Check&#8209;engine light &mdash; EVAP purge valve replaced at no charge</div></li>
           <li><div class="d">Mar 2026</div><div class="m">59,318 mi</div>
             <div class="t">60K prepaid service &mdash; oil, brake fluid, cabin and fine&#8209;particle filters, wipers</div></li>
-          <li><div class="d">Nov 2026</div><div class="m">64,156 mi</div>
+          <li><div class="d">Dec 2026</div><div class="m">64,181 mi</div>
             <div class="t">Today</div></li>
         </ul>
       </div>
@@ -401,7 +412,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
 <section class="price-band" id="price">
   <div class="wrap">
     <div class="kicker">Asking</div>
-    <div class="num">$119,072</div>
+    <div class="num">$109,072</div>
     <div class="per">Private sale &middot; no dealer &middot; no doc fees</div>
     <p class="say">We are offering it to a few friends before it goes to a dealer or a listing.
     No hurry &mdash; we would just like it to go to someone who will enjoy it.</p>
@@ -420,7 +431,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
         <table class="spec">
           <tr><td>Year / model</td><td>2019 Mercedes&#8209;AMG G 63</td></tr>
           <tr><td>VIN</td><td>WDCYC7HJ4KX320409</td></tr>
-          <tr><td>Mileage</td><td>64,156</td></tr>
+          <tr><td>Mileage</td><td>64,181</td></tr>
           <tr><td>Exterior</td><td>Obsidian Black Metallic</td></tr>
           <tr><td>Interior</td><td>designo Saddle Brown / Black Nappa</td></tr>
           <tr><td>Engine</td><td>4.0L biturbo V8, 577 hp</td></tr>
@@ -440,7 +451,7 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
         of your choice is welcome.</p>
 
         <div class="grp" style="margin-top:34px">Price</div>
-        <p><strong style="font-size:21px">$119,072.</strong> Private
+        <p><strong style="font-size:21px">$109,072.</strong> Private
         sale &mdash; no dealer markup and no doc fees.</p>
 
         <div class="grp" style="margin-top:34px">Goes with the truck</div>
